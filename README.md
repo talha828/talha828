@@ -69,6 +69,12 @@ All of them are open-source — lightweight, cross-platform, and community-first
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/talha-iqbal-371aa5229/)
 [![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium)](https://medium.com/@talha.developer.01)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat&logo=stack-overflow)](https://stackoverflow.com/users/14902675/talha-iqbal)
+<!-- Wilcom Thrive member badge — updates automatically -->
+<a href="https://wilcom.com/thrive#/m/vudyza9p?s=embed" target="_blank" rel="noopener">
+  <img src="https://thrive-933813757.catalystserverless.com/server/thrive_api/execute/badge/vudyza9p.svg?f=strip&t=dark"
+       alt="Wilcom Thrive Bronze Member — verified"
+       width="360" height="92" />
+</a>
 
 
 *🔍 Exploring the intersection of AI and cybersecurity. Always open to collabs!*
